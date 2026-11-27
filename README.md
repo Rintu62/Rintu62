@@ -21,7 +21,7 @@ I'm a passionate developer from Chandigarh, India, interested in **AI/ML, Web De
 
 <br>
 
-Attention : - build my own AI assistant—one step closer to smarter automation.
+Attention - build my own AI assistant—one step closer to smarter automation.
 
 -  I'm currently working on **AI/ML projects**
 -  I'm currently learning **Full Stack | DSA | System Design**
